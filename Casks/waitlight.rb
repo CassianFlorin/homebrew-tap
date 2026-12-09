@@ -1,6 +1,6 @@
 cask "waitlight" do
-  version "0.12.2"
-  sha256 "1839e9a9152f7037d7e5a42e04a1e36aa0875e62a6749e504276566df5b1877a"
+  version "0.13.0"
+  sha256 "230828ff52dea8c260aa7ba59392e1d168ea1ccf7a2c03ceecc4568ce5396e78"
 
   url "https://github.com/CassianFlorin/Waitlight/releases/download/v#{version}/Waitlight-#{version}.dmg"
   name "Waitlight"
